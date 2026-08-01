@@ -1,98 +1,83 @@
-<h1 align="center"> Naeem Sheikh</h1>
+<h1 align="center">Naeem Sheikh</h1>
 
 <p align="center">
-<b>Linux System Administrator • Golang Backend Developer • Infrastructure Engineer</b>
+  <b>Linux Systems Engineer • Go Backend Developer • Infrastructure Engineer</b>
 </p>
 
 <p align="center">
-Building secure, scalable and automated hosting infrastructure.
+  Building secure, scalable hosting platforms with automation, monitoring, and reliable operations.
 </p>
 
 <p align="center">
-<a href="https://github.com/naeem-root">
-<img src="https://komarev.com/ghpvc/?username=naeem-root&label=Profile%20Views&color=0e75b6&style=flat"/>
-</a>
-
-<a href="https://github.com/naeem-root?tab=followers">
-<img src="https://img.shields.io/github/followers/naeem-root?style=flat&logo=github"/>
-</a>
-
-<a href="https://github.com/naeem-root">
-<img src="https://img.shields.io/github/stars/naeem-root?affiliations=OWNER&style=flat"/>
-</a>
-
+  <a href="https://github.com/naeem-root">
+    <img src="https://komarev.com/ghpvc/?username=naeem-root&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views"/>
+  </a>
+  <a href="https://github.com/naeem-root?tab=followers">
+    <img src="https://img.shields.io/github/followers/naeem-root?style=flat&logo=github" alt="GitHub followers"/>
+  </a>
+  <a href="https://github.com/naeem-root">
+    <img src="https://img.shields.io/github/stars/naeem-root?affiliations=OWNER&style=flat" alt="GitHub stars"/>
+  </a>
 </p>
 
 ---
 
-# 👨‍💻 About Me
+## 👨‍💻 About Me
 
-I'm a Linux System Administrator with over **5 years of experience** managing production Linux servers and web hosting infrastructure.
+I’m a Linux systems engineer with over 5 years of experience building, securing, and operating production hosting infrastructure. I enjoy creating reliable backend systems with Go, automating repetitive operations, and improving security and observability across services.
 
-I enjoy building reliable backend systems with **Go**, automating infrastructure, improving server security, and designing monitoring solutions.
+### Quick Snapshot
 
-Currently focused on:
-
-- Linux Infrastructure
-- Cloud Technologies
-- Backend Development with Go
-- Monitoring & Observability
-- Automation
-- Kubernetes
+- Production Linux administration
+- Hosting infrastructure automation
+- Security hardening and monitoring
+- Backend development with Go
+- Cloud and platform reliability
 
 ---
 
-# 🚀 What I Do
+## 🚀 Core Focus
 
-🖥 Linux Server Administration
-
-⚙ Hosting Infrastructure
-
-☁ Cloud Infrastructure
-
-🔐 Server Security
-
-📊 Monitoring Systems
-
-🌐 Networking
-
-🤖 Backend Development
+- Linux server administration and operations
+- Hosting infrastructure and automation
+- Cloud infrastructure and platform reliability
+- Security, monitoring, and incident response
+- Networking, DNS, and backend systems
 
 ---
 
-# 🛠 Tech Stack
+## 🔧 Strengths
+
+- Building dependable Linux environments for production workloads
+- Automating infrastructure tasks to reduce downtime and manual effort
+- Designing monitoring and alerting for healthy, observable systems
+- Developing lightweight backend services and tooling with Go
+
+---
+
+## 🛠 Tech Stack
 
 ### Infrastructure
 
-<p>
-
-<img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,nginx,redis,mysql,git,github"/>
-
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,nginx,redis,mysql,git,github" alt="Infrastructure stack"/>
 </p>
-
----
 
 ### Programming
 
-<p>
-
-<img src="https://skillicons.dev/icons?i=go,python,bash,php"/>
-
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=go,python,bash,php" alt="Programming languages"/>
 </p>
-
----
 
 ### Cloud
 
-<p>
-
-<img src="https://skillicons.dev/icons?i=aws,gcp,azure,cloudflare"/>
-
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,gcp,azure,cloudflare" alt="Cloud platforms"/>
 </p>
 
 ---
 
-# 💼 Daily Technologies
+## 💼 Daily Technologies
 
 - Linux
 - cPanel & WHM
@@ -113,61 +98,35 @@ Currently focused on:
 
 ---
 
-# 📊 Monitoring & Observability
+## 📊 Monitoring & Observability
 
 - Prometheus
 - Grafana
 - Netdata
-- Custom Monitoring Solutions
-- Service Monitoring
-- Server Health Monitoring
-- Resource Monitoring
+- Custom monitoring solutions
+- Service monitoring
+- Server health monitoring
+- Resource monitoring
 
 ---
 
-# 🚀 Featured Projects
+## 🚀 Featured Projects
 
-## 🛰 WG Monitor
+### 🛰 WG Monitor
+Lightweight server monitoring platform written in Go with CPU, RAM, disk, network, and service monitoring.
 
-Lightweight server monitoring platform written in Go.
+### 🤖 Hosting RAG Chatbot
+AI-powered customer support assistant for web hosting, built around Go, Python, and a markdown knowledge base.
 
-**Features**
-
-- CPU Monitoring
-- RAM Monitoring
-- Disk Monitoring
-- Network Monitoring
-- Service Monitoring
-- Push Architecture
-- JSON API
-
----
-
-## 🤖 Hosting RAG Chatbot
-
-AI-powered customer support assistant for web hosting.
-
-- Golang
-- Python
-- Markdown Knowledge Base
-- Vector Search
-- AI Integration
-
----
-
-## 🌐 Go DNS Server
-
+### 🌐 Go DNS Server
 Experimental authoritative DNS server written in Go.
 
----
-
-## ⚙ Hosting Automation
-
+### ⚙ Hosting Automation
 Automation tools for Linux servers and hosting infrastructure.
 
 ---
 
-# 🌱 Currently Learning
+## 🌱 Currently Learning
 
 - Kubernetes
 - Cloud Native
@@ -179,70 +138,36 @@ Automation tools for Linux servers and hosting infrastructure.
 
 ---
 
-# 📈 GitHub Statistics
+## 📈 GitHub Activity
 
 <p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=naeem-root&theme=github_dark" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=naeem-root&theme=github_dark" alt="Most Used Languages" />
+</p>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=naeem-root&show_icons=true&theme=github_dark&hide_border=true"/>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=naeem-root&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+</p>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naeem-root&layout=compact&theme=github_dark&hide_border=true"/>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=naeem-root&theme=github-dark&hide_border=true" alt="Contribution Graph" />
+</p>
 
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=naeem-root&theme=github_dark" alt="GitHub Profile Details" />
 </p>
 
 ---
 
-# 🔥 GitHub Streak
+## 🤝 Connect With Me
 
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=naeem-root&theme=github-dark-blue&hide_border=true"/>
-
-</p>
-
----
-
-# 📊 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=naeem-root&theme=github-dark&hide_border=true"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=naeem-root&theme=algolia&column=4"/>
-
-</p>
-
----
-
-# 🤝 Connect With Me
-
-🌐 Website
-
-https://naeem.info
-
-💼 LinkedIn
-
-https://www.linkedin.com/in/naeem-root
-
-💻 GitHub
-
-https://github.com/naeem-root
-
-📧 Email
-
-hello@naeem.info
+- Website: https://naeem.info
+- LinkedIn: https://www.linkedin.com/in/naeem-root
+- GitHub: https://github.com/naeem-root
+- Email: hello@naeem.info
 
 ---
 
 <p align="center">
-
-<i>"Infrastructure is invisible when it works, invaluable when it matters."</i>
-
+  <i>"Infrastructure is invisible when it works, invaluable when it matters."</i>
 </p>
