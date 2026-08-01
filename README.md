@@ -237,7 +237,7 @@ https://github.com/naeem-root
 
 📧 Email
 
-contact@naeem.info
+hello@naeem.info
 
 ---
 
