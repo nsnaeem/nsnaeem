@@ -57,35 +57,22 @@ I’m a Linux systems engineer with over 5 years of experience building, securin
 
 ## 🛠 Tech Stack
 
-<style>
-  @keyframes floatUp {
-    0%, 100% { transform: translateY(0px); }
-    50% { transform: translateY(-6px); }
-  }
-</style>
-
 ### Infrastructure
 
 <p align="center">
-  <span style="display:inline-block; animation:floatUp 2.2s ease-in-out infinite;">
-    <img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,nginx,redis,mysql,git,github" alt="Infrastructure stack" width="520"/>
-  </span>
+  <img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,nginx,redis,mysql,git,github" alt="Infrastructure stack" width="400"/>
 </p>
 
 ### Programming
 
 <p align="center">
-  <span style="display:inline-block; animation:floatUp 2.2s ease-in-out infinite; animation-delay:0.2s;">
-    <img src="https://skillicons.dev/icons?i=go,python,bash,php" alt="Programming languages" width="360"/>
-  </span>
+  <img src="https://skillicons.dev/icons?i=go,python,bash,php" alt="Programming languages" width="260"/>
 </p>
 
 ### Cloud
 
 <p align="center">
-  <span style="display:inline-block; animation:floatUp 2.2s ease-in-out infinite; animation-delay:0.4s;">
-    <img src="https://skillicons.dev/icons?i=aws,gcp,azure,cloudflare" alt="Cloud platforms" width="360"/>
-  </span>
+  <img src="https://skillicons.dev/icons?i=aws,gcp,azure,cloudflare" alt="Cloud platforms" width="260"/>
 </p>
 
 <p align="center">
