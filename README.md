@@ -9,14 +9,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/naeem-root">
-    <img src="https://komarev.com/ghpvc/?username=naeem-root&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views"/>
+  <a href="https://github.com/nsnaeem">
+    <img src="https://komarev.com/ghpvc/?username=nsnaeem&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views"/>
   </a>
-  <a href="https://github.com/naeem-root?tab=followers">
-    <img src="https://img.shields.io/github/followers/naeem-root?style=flat&logo=github" alt="GitHub followers"/>
+  <a href="https://github.com/nsnaeem?tab=followers">
+    <img src="https://img.shields.io/github/followers/nsnaeem?style=flat&logo=github" alt="GitHub followers"/>
   </a>
-  <a href="https://github.com/naeem-root">
-    <img src="https://img.shields.io/github/stars/naeem-root?affiliations=OWNER&style=flat" alt="GitHub stars"/>
+  <a href="https://github.com/nsnaeem">
+    <img src="https://img.shields.io/github/stars/nsnaeem?affiliations=OWNER&style=flat" alt="GitHub stars"/>
   </a>
 </p>
 
@@ -145,20 +145,20 @@ Automation tools for Linux servers and hosting infrastructure.
 ## 📈 GitHub Activity
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=naeem-root&theme=github_dark" alt="GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=naeem-root&theme=github_dark" alt="Most Used Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nsnaeem&theme=github_dark" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nsnaeem&theme=github_dark" alt="Most Used Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=naeem-root&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=nsnaeem&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=naeem-root&theme=github-dark&hide_border=true" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nsnaeem&theme=github-dark&hide_border=true" alt="Contribution Graph" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=naeem-root&theme=github_dark" alt="GitHub Profile Details" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nsnaeem&theme=github_dark" alt="GitHub Profile Details" />
 </p>
 
 ---
@@ -166,8 +166,8 @@ Automation tools for Linux servers and hosting infrastructure.
 ## 🤝 Connect With Me
 
 - Website: https://naeem.info
-- LinkedIn: https://www.linkedin.com/in/naeem-root
-- GitHub: https://github.com/naeem-root
+- LinkedIn: https://www.linkedin.com/in/nsnaeem
+- GitHub: https://github.com/nsnaeem
 - Email: hello@naeem.info
 
 ---
