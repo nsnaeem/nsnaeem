@@ -2,7 +2,7 @@
 
 **Linux Systems Engineer | Hosting infrastructure, automation and Go**
 
-I build, secure and operate production Linux hosting infrastructure, with over 5 years of hands-on experience. I also write backend services and tools in Go to automate operations and improve monitoring.
+I build, secure and operate production Linux hosting infrastructure, with over 6 years of hands-on experience. I also write backend services and tools in Go to automate operations and improve monitoring.
 
 [Website](https://naeem.info) · [LinkedIn](https://www.linkedin.com/in/nsnaeem) · [Email](mailto:hello@naeem.info)
 
