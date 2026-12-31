@@ -26,13 +26,14 @@ I build, secure and operate production Linux hosting infrastructure, with over 5
 
 ## Projects
 
+**[WG Monitor](https://wgmonitor.com)** (live): hosted server monitoring for Linux and Windows. A lightweight Go agent reports system metrics, disk health and service status over outbound HTTPS, with email and signed webhook alerts.
+
 **[go-whois-server](https://github.com/nsnaeem/go-whois-server)**: HTTP API for domain, IP and ASN lookups, with WHOIS, RDAP fallback and in-memory caching.
 
 **[Go-REST-API](https://github.com/nsnaeem/Go-REST-API)**: REST API in Go with user and product modules and database migrations.
 
 ### Other work (source not public)
 
-- **WG Monitor:** lightweight server monitoring platform in Go, covering CPU, RAM, disk, network and services
 - **Hosting RAG Chatbot:** AI support assistant for web hosting, built with Go, Python and a Markdown knowledge base
 - **Go DNS Server:** experimental authoritative DNS server
 - **Hosting Automation:** tools for managing Linux servers and hosting infrastructure
